@@ -1,0 +1,45 @@
+WEBVTT
+
+NOTE Synthetic transcript for the meetingactions demo. People and company are made up.
+
+00:00:02.000 --> 00:00:06.500
+<v Asha Rao>Morning everyone. Let me share my screen first.</v>
+
+00:00:07.000 --> 00:00:15.000
+<v Asha Rao>Quick update on the Northwind renewal. They want the revised quote before the holidays.</v>
+
+00:00:15.500 --> 00:00:22.000
+<v Vikram Sethi>I'll send the revised quote to Northwind by Friday.</v>
+
+00:00:22.500 --> 00:00:30.000
+<v Asha Rao>Great. Meera, can you update the churn dashboard with the November numbers before Monday?</v>
+
+00:00:30.500 --> 00:00:33.000
+<v Meera Iyer>Sure, will do.</v>
+
+00:00:34.000 --> 00:00:44.000
+<v Asha Rao>We also need to fix the login timeout bug that support keeps flagging.</v>
+
+00:00:44.500 --> 00:00:48.000
+<v Rahul Das>Yes, I can take that.</v>
+
+00:00:49.000 --> 00:00:58.000
+<v Rahul Das>Separately, maybe we could look at moving the reports to DuckDB at some point.</v>
+
+00:00:58.500 --> 00:01:06.000
+<v Vikram Sethi>Action item: Meera to share the Q1 hiring plan with finance in two days.</v>
+
+00:01:06.500 --> 00:01:14.000
+<v Asha Rao>Rahul, could you review the vendor security questionnaire tomorrow?</v>
+
+00:01:14.500 --> 00:01:19.000
+<v Rahul Das>No, I can't this week, I'm on leave from tomorrow.</v>
+
+00:01:19.500 --> 00:01:26.000
+<v Asha Rao>OK, assign the questionnaire review to Vikram then.</v>
+
+00:01:27.000 --> 00:01:34.000
+<v Meera Iyer>I already sent the onboarding checklist, so no need to resend it.</v>
+
+00:01:34.500 --> 00:01:42.000
+<v Asha Rao>Last one. Let me book the offsite venue for 15 Jan. I'll be quick with the rest.</v>

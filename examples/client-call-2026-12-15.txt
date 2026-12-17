@@ -1,0 +1,8 @@
+[00:00:05] Karan Mehta: Thanks for joining. The main issue is that the GST invoices from the new billing system don't match the bank credits.
+[00:01:10] Sara Khan: I'll pull the last three months of settlement files and send them over today.
+[00:02:30] Karan Mehta: Perfect. Nikhil, can you write the reconciliation script so it flags short settlements?
+[00:02:41] Nikhil: Yes, I'll have a first version ready by 22 Dec.
+[00:03:15] Sara Khan: We should probably document the fee rules somewhere.
+[00:04:02] Karan Mehta: Will we need access to the bank portal?
+[00:04:20] Nikhil: Not for now. Please share a sample bank statement CSV with the account numbers masked by tomorrow.
+[00:04:31] Karan Mehta: Sure.
